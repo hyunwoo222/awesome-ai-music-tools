@@ -112,6 +112,7 @@ A curated, workflow-oriented directory of **AI music generators, audio utilities
 - [Personalized Song Gift](https://personalizedsonggift.org/) - Instant custom song & 9:16 vertical video gift generator from someone's name, relationship, and 2–3 real memories (free full preview with no card; one-time unlock from $9.99, no subscription).
 
 ---
+- [Name in Tune](https://nameintune.com/) - Personalized English song gifts from names and shared memories, with lyric review before paid MP3/WAV recordings and a private gift page; new accounts receive limited preview credits.
 
 ## 7. Open-Source Models & Research Frameworks
 
