@@ -59,6 +59,7 @@ A curated, workflow-oriented directory of **AI music generators, audio utilities
 - [Ultimate Vocal Remover (UVR5)](https://github.com/Anjok07/ultimatevocalremovergui) - Free desktop GUI wrapping multiple state-of-the-art vocal and stem separation models.
 - [Moises](https://moises.ai/) - Popular AI stem splitter, chord detector, and pitch/tempo changer for musicians.
 - [LALAL.AI](https://www.lalal.ai/) - Web-based stem separation and voice cleaner supporting 10+ instrument stems.
+- [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) - Separates a track into vocals and accompaniment, with asynchronous result retrieval through a paid API.
 - [FFmpeg](https://ffmpeg.org/) - Industry-standard open-source CLI for audio/video transcoding, normalization, and muxing.
 - [Audacity](https://www.audacityteam.org/) - Free, open-source cross-platform audio editor with OpenVINO AI plugin support.
 - [Suno Downloader](https://getsongmp3.com/) - Independent browser-based utility (not affiliated with Suno) to save public Suno tracks as 192 kbps MP3 with cover art (JPEG) and lyrics (TXT); free, no signup, local browser conversion.
