@@ -50,6 +50,7 @@ A curated, workflow-oriented directory of **AI music generators, audio utilities
 - [Mubert](https://mubert.com/) - Generative music engine and API for real-time adaptive soundtracks.
 - [ElevenLabs Music](https://elevenlabs.io/) - Generative audio and vocal synthesis suite from ElevenLabs.
 - [Stable Audio](https://stableaudio.com/) - Stability AI's text-to-audio and music generation model with variable-length exports.
+- [MartLLM](https://martllm.com/docs/mcp) - Hosted API and MCP server giving agents ACE-Step and Seed Audio song, audio and voice-clone models alongside 340+ image, video and text models; every call is quoted before it runs and can be capped, links expire so files must be downloaded. Paid, prepaid from $5, no free tier.
 
 ---
 
